@@ -1,0 +1,237 @@
+/*ALWAYS ADD THESE AT THE TOP OF CSS DOCUMENT*/
+
+*{
+    box-sizing: border-box;
+}
+
+body, html{
+    min-height: 100vh;
+    margin: 0;
+}
+
+img{
+    max-width: 100%;
+}
+/*END ALWAYS INCLUDED STYLES*/
+
+body{
+    font-family: arial;
+}
+
+header{
+    padding: 30px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.Primary-nav{
+    margin: o;
+    padding: 0;
+    list-style-type: none;
+    display: flex;
+    gap: 40px;
+}
+
+iframe{
+    width: 100%;
+    height: 75vh;
+}
+
+model-viewer{
+   min-width: 100%;
+    height: 70vh;
+}
+
+.wrapper{
+    max-width: 1275px;
+    margin: auto;
+}
+
+
+.purple-bkg{
+    background: #A7ACC5;
+    padding: 80px;
+}
+
+.green-bkg{
+    background: #9ADBCF;
+    padding: 80px;
+}
+
+.pink-bkg{
+    background: #FFB7B2;
+    padding: 80px;
+}
+
+.yellow-bkg{
+    background: #FFD99D;
+    padding: 80px;
+}
+
+.grid-parent-slider{
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+}
+
+.grid-parent-4{
+    display: grid;
+    grid-template-columns: repeat(4,3fr);
+}
+
+.audio-grid{
+    background: pink;
+    display: grid;
+    grid-template-columns: repeat(3, 4fr);
+    gap: 20px;
+}
+
+h2{
+    font-size: 96px;
+    font-family: "Irish Grover", system-ui;
+
+}
+
+p {
+    font-family:"Inter", sans-serif;
+    font-style: extra-bold;
+}
+
+a {
+    font-family: "Irish Grover", monospace;
+}
+
+q{
+    font-family: "Inter", sans-serif;
+
+}
+
+.button{
+    font-family: "Inter", sans-serif;
+}
+
+.Names{
+    font-family: "Irish Grover", monospace;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.logo{
+    text-decoration: none;
+    color: black;
+    display: flex;
+    align-items: center;
+
+}
+
+.logo-sm{
+    font-family: "Irish Grover", monospace;
+    font-size: 26px;
+    font-weight: 600;
+    width: 120px;
+    text-align: center;
+}
+
+.logo-bg{
+    font-family: "Irish Grover", monospace;
+    font-size: 83px;
+    font-weight: 600;
+}
+
+.button{
+    text-decoration: none;
+    color:black;
+    background-color: #FFB7B2;
+    padding: 8px 16px;
+    display: inline-block;
+   border-radius: 27px;
+  transition: background-color .5s;
+}
+
+.button:hover {
+    background: #fdbaba;
+    transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+
+}
+
+.slider-row {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 30px;
+  width: 100%;
+  padding: 20px 0;
+  flex-wrap: wrap;       
+}
+
+.slider-item {
+  flex: 1;              
+  max-width: 250px;      
+  min-width: 120px;      
+  text-align: center;
+}
+
+.slider-item span {
+  display: block;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.slider {
+  width: 100%;
+  height: 30px;
+  border-radius: 50px;
+  overflow: hidden;
+  backdrop-filter: blur(3px);
+}
+
+.fill {
+  height: 100%;
+  width: var(--percent);
+  background: linear-gradient(to right, #4f8e4b);
+  border-radius: 50px;
+}
+
+span{
+    font-family: "Irish Grover", sans-serif;
+}
+
+.audio-card {
+  width: 260px;
+  background: #f5bfc0; /* pink vibe */
+  padding: 12px;
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+}
+
+.date {
+  text-align: center;
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.waveform {
+  background: none;
+  text-align: center;
+  padding: 8px 0;
+}
+
+.waveform svg rect {
+  fill: black;
+}
+
+.quote {
+  text-align: center;
+  font-size: 16px;
+  font-weight: bold;
+  margin: 8px 0;
+  font-style: italic;
+}
+
+audio {
+  width: 100%;
+  margin-top: 5px;
+  background: black;
+  border-radius: 5px;
+}
